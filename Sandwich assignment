@@ -1,0 +1,29 @@
+7-8
+sandwiches = ['tuna', 'chicken', 'pastrami', 'veggie', 'turkey']
+
+
+for sandwich in sandwiches:
+    print("I made "  sandwich  " sandwich.")
+    done.append(sandwich)
+
+print("Done sandwiches:")
+for sandwich in done:
+    print(sandwich)
+
+
+7-9
+
+sandwiches = ['tuna', 'chicken', 'pastrami', 'veggie', 'turkey']
+
+print("Sorry we ran out of pastrami sandwiches.")
+print("\nSanwiches:")
+
+while "pastrami" in sandwiches:
+    sandwiches.remove("pastrami")
+    
+for sandwich in sandwiches:
+    print("I made your",sandwich,"sandwich." )
+    done.append(sandwich)
+print("\nFinished Sandwiches: ")  
+for sandwich in done:
+    print(sandwich)
